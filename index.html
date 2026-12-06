@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday time</title>
+    <link rel="stylesheet" href="./style/index.css">
+    <link rel="stylesheet" href="./style/footer.css ">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style/main.css">
+</head>
+
+<body>
+    <header class="head" id="top">
+        <img src="./icons/icon.ico" alt="HolidayTime">
+        <button class="burger" aria-label="Меню" aria-expanded="false">☰</button>
+        <div class="language">
+            <p>UA</p>
+            <div class="language-menu">
+                <a href="">UA</a>
+                <a href="">EN</a>
+            </div>
+        </div>
+        <button class="signin" data-open-modal>Sign in</button>
+        <nav class="nav">
+            <ul>
+                <li class="item"><a href="./index.html">ГОЛОВНА</a></li>
+                <li class="item"><a href="./aboutus.html">ПРО НАС</a></li>
+                <li class="item"><a href="./buy.html">ЗАБРОНЮВАТИ</a></li>
+                <li class="item"><a href="./contacts.html">КОНТАКТИ</a></li>
+                <li class="item"><a href="./registration.html">ОСОБИСТИЙ КАБІНЕТ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <article class="image">
+            <img src="./icons/image2.png">
+            <div class="image-text">
+                <p style="font-size: 35px;">HolidayTime</p>
+                <p>Автентичний відпочинок серед українського колориту!</p>
+            </div>
+        </article>
+
+        <article class="info">
+            <div class="card-image">
+                <div class="img-switch-div">
+                    <img class="img-switch" src="./icons/image4.png">
+                    <div class="col"></div>
+                </div>
+            </div>
+            <div class="info-text">
+                <p>Активний відпочинок у нетипових лоцаціях. Незаймана природа та місцевий колорит
+                    подарують Вам незабутні враження.</p>
+            </div>
+        </article>
+    
+        <article class="reviews">
+            <h2>Відгуки про наш сайт</h2>
+            <button class="reviews__btn reviews__prev" aria-label="Назад">&#8249;</button>
+            <div class="reviews__viewport">
+                <div class="reviews__track">
+                    <div class="reviews__slide"><blockquote>Зручний сайт, бронювання зайняло кілька хвилин. Відпочинок був чудовий!</blockquote><b>Олена, Київ</b></div>
+                    <div class="reviews__slide"><blockquote>Дуже гарні фото та зрозумілий пошук. Знайшов будиночок у Карпатах.</blockquote><b>Андрій, Львів</b></div>
+                    <div class="reviews__slide"><blockquote>На телефоні все зручно, меню й кнопки працюють без проблем.</blockquote><b>Ірина, Харків</b></div>
+                </div>
+            </div>
+            <button class="reviews__btn reviews__next" aria-label="Далі">&#8250;</button>
+        </article>
+    </section>
+
+    <a href="#top" id="link-to-top" aria-label="Нагору">&#8593;</a>
+
+    <footer>
+        <p>&copy; 2021 Holiday time. All rights reserved</p>
+    </footer>
+    <div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <div class="auth-modal__box">
+            <button class="auth-modal__close" aria-label="Закрити">&times;</button>
+            <h3 id="authTitle">Sign in</h3>
+            <form id="authForm">
+                <input id="authEmail" type="email" placeholder="email" required>
+                <input id="authPassword" type="password" placeholder="password" required minlength="6">
+                <p class="auth-modal__msg" id="authMsg"></p>
+                <button type="submit">Увійти</button>
+            </form>
+        </div>
+    </div>
+    <script src="./scripts/main.js"></script>
+</body>
+
+</html>

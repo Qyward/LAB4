@@ -9,8 +9,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-left: 138px;
-    height: 80px;
+    flex-direction: row;
+    padding-left: 138px;    
 }
 
 .text{
@@ -79,4 +79,14 @@
 .language:hover .language-menu{
     display: flex;
     color: var(--white);
+}
+
+@media screen and (max-width: 1190px){
+    .head{
+        flex-direction: column;
+    }
+    .head ul {
+        flex-direction: column;
+        margin-right: auto;
+    }
 }

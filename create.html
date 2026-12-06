@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Створити пропозицію — HolidayTime</title>
+
+    <link rel="stylesheet" href="style/create.css">
+    <link rel="stylesheet" href="./style/main.css">
+</head>
+<body>
+    <header class="head" id="top">
+        <img src="./icons/icon.ico" alt="HolidayTime">
+        <button class="burger" aria-label="Меню" aria-expanded="false">☰</button>
+        <div class="language">
+            <p>UA</p>
+            <div class="language-menu">
+                <a href="">UA</a>
+                <a href="">EN</a>
+            </div>
+        </div>
+        <button class="signin" data-open-modal>Sign in</button>
+        <nav class="nav">
+            <ul>
+                <li class="item"><a href="./index.html">ГОЛОВНА</a></li>
+                <li class="item"><a href="./aboutus.html">ПРО НАС</a></li>
+                <li class="item"><a href="./buy.html">ЗАБРОНЮВАТИ</a></li>
+                <li class="item"><a href="./contacts.html">КОНТАКТИ</a></li>
+                <li class="item"><a href="./registration.html">ОСОБИСТИЙ КАБІНЕТ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="input">
+        <input id="name" type="text">
+        <textarea id="text" style="height: 200px"></textarea>
+        <input type="file" id="file">
+        <button onclick="send()">Create</button>
+    </section>
+<div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <div class="auth-modal__box">
+            <button class="auth-modal__close" aria-label="Закрити">&times;</button>
+            <h3 id="authTitle">Sign in</h3>
+            <form id="authForm">
+                <input id="authEmail" type="email" placeholder="email" required>
+                <input id="authPassword" type="password" placeholder="password" required minlength="6">
+                <p class="auth-modal__msg" id="authMsg"></p>
+                <button type="submit">Увійти</button>
+            </form>
+        </div>
+    </div>
+    <script src="./scripts/main.js"></script>
+</body>
+<script src="./scripts/createOffer.js"></script>
+</html>
